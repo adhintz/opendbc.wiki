@@ -6,7 +6,7 @@ Here are my guesses for the CAN signals: https://github.com/adhintz/opendbc/wiki
 
 CAN buses mentioned with examples:
 * IHS  
-** sensor blind spot  http://connectors.dcctools.com/details.htm?id=202861  
-** MODULE-VIDEO ROUTING C1 http://connectors.dcctools.com/details.htm?id=203054
+  * sensor blind spot  http://connectors.dcctools.com/details.htm?id=202861  
+  * MODULE-VIDEO ROUTING C1 http://connectors.dcctools.com/details.htm?id=203054
 * CAN C  ( also CAN C PRIVATE FUSION BUS )
-** forward-facing camera http://connectors.dcctools.com/details.htm?id=203000
+  * forward-facing camera http://connectors.dcctools.com/details.htm?id=203000
