@@ -1,0 +1,5 @@
+To look up technical details (pin-outs) on electronic parts, search this site: http://connectors.dcctools.com/home.htm
+
+For example, here's the connector for the forward-facing camera (68251812AG) that's next to the rear-view mirror: http://connectors.dcctools.com/details.htm?id=203000
+
+Here are my guesses for the CAN signals: https://github.com/adhintz/opendbc/wiki/Chrysler-Pacifica-2017-Hybrid-DBC-guesses
