@@ -10,3 +10,4 @@ CAN buses mentioned with examples:
   * MODULE-VIDEO ROUTING C1 http://connectors.dcctools.com/details.htm?id=203054
 * CAN C  ( also CAN C PRIVATE FUSION BUS )
   * forward-facing camera http://connectors.dcctools.com/details.htm?id=203000
+  * MODULE-PARK ASSIST C1 http://connectors.dcctools.com/details.htm?id=203204
