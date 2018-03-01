@@ -41,4 +41,12 @@ a8 bytes 3/4 are accel?
 38c byte 7 incrementing counter, overflows into incrementing byte 6
 3ae byte 5 is slowly increasing, but not uniform
 3ce byte 3 slowly changes as does byte 4
+
+7e0 is a request, 7e8 is a response. Examples of these from a pacifica forum post:
+Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,OBD Header
+Engine Coolant Temp,Coolant Temp,22011D,A-63,-40,120,C,7E0
+Engine Oil Temp,Oil Temp,220121,A-63,-40,120,C,7E0
+Accelerator Pedal Position,Acc Pedal,22114B,A*100/255,0,100,%,7E0
+Commanded Power,Cmd Power,221997,A*100/255,0,100,%,7E0
+221999,221999,221999,A,0,100,Unit,7E0
 </pre>
