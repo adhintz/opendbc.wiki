@@ -42,7 +42,7 @@ a8 bytes 3/4 are accel?
 3ae byte 5 is slowly increasing, but not uniform
 3ce byte 3 slowly changes as does byte 4
 
-7e0 is a request, 7e8 is a response. Examples of these from a pacifica forum post:
+7e0 is a request, 7e8 is a response. Examples of these from a pacificaforums post by Breezy:
 Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,OBD Header
 Engine Coolant Temp,Coolant Temp,22011D,A-63,-40,120,C,7E0
 Engine Oil Temp,Oil Temp,220121,A-63,-40,120,C,7E0
