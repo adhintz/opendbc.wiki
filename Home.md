@@ -16,3 +16,4 @@ CAN buses mentioned with examples:
   * MODULE-PARK ASSIST C1 http://connectors.dcctools.com/details.htm?id=203204
 
 List of CAN buses based on part list: CAN C BODY, CAN C IP, CAN IHS BODY, CAN IHS IP
+IHS is interior high speed (less critical systems). C is for more critical systems.
