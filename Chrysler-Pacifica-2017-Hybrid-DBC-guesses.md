@@ -1,5 +1,6 @@
 <pre>
 a8 bytes 3/4 are accel?
+101 byte 3 is energy consumption or engine rpm
 102 bytes 1/2 steering angle. factor=0.3187251, offset=-1307.888, -360,360 (right,left). top 3 bits not used.. ✅ STEERING
     bytes 3/4 are steering delta?
 108 bytes 5/6 are accel
@@ -10,9 +11,11 @@ a8 bytes 3/4 are accel?
     byte 4 bitmask 32 triggered by camera on?
     bytes 5/6 are speed/rpm
 120 byte 3 is accel?
+122 byte 1 set when accel pedal is pushed all the way in
 123 byte 2 is signed unknown
 126 something with accel (bytes 5/6 energy consumption?)
 12c byte 3 seen in auto-park (accel or steering) TODO compare to non-autopark
+134 byte 6 is accel
 14b bytes 1/2 break pedal intensity
 14c bytes 1/2 steering angle.
     bytes 5/6 are power use/regen
@@ -22,6 +25,7 @@ a8 bytes 3/4 are accel?
     bytes 3/4 are speed/rpm?  
     (dodge had bytes 2/3, 14 bits as the speed)
 214 byte2 byte4 seen in auto-park (accel or steering) TODO compare to non-autopark
+22f byte1 is accel
 260 byte 2 auto-park steering wheel actuator? TODO compare to non-autopark THIS is 08 in non-auto-park
   bytes 2/4 perhaps gear? (08xx00 park, 0cxx01 rev, 08xx00 drive, 08xx01 park.... seems suspicious)
   bytes 7/8 signed are a repeated wave
@@ -31,9 +35,12 @@ a8 bytes 3/4 are accel?
 294 bytes 4 breaking intensity
 2e0 distance counter (bytes 1/2 and bytes 3/4 (slightly smaller value))
 2ea Gear Shift byte 0 bitmask 4.... maybe 4=D, 3=N, 2=R, 1=P  ✅ PRNDL "Reverse" "Drive" "Neutral" "Park" ;
-318 high beams: new one  at byte 0 bitmask 8 (could also be 334 bit)
+2fc byte2 is accel, byte 6 is accel
+318 STEERING_LEVERS ✅ byte0 turnsignal  bitmask 1 left; bitmask2 right.
+  --  high beams: new one  at byte 0 bitmask 8 (could also be 334 bit) (try this out)
 330 byte 3 bitmask 8 set is traction is off
 334 byte 3 door status. (bitmask 2 FL open, 4 FR open, 8 RL open, 16 RR open, 64 trunk open) ✅  DOORS    DOOR_OPEN_FL  DOOR_OPEN_RR DOOR_OPEN_TRUNK
+-- also what's displayed on the dashboard (turn signals)
 33a gear 
 350 byte 1 incrementing counter, then affects byte 2 on overflow
 36e byte 1 accel? 
