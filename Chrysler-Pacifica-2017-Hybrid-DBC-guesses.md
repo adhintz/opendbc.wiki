@@ -33,6 +33,7 @@ a8 bytes 3/4 are accel?
   byte 0 bitmask 16 if brake is on at all (perhaps break light) ✅ BRAKE_PRESSED
 28f new one  at byte 0 bitmask 2 or 1 set when plugged in to charge. 0 if not charged.
 292 byte 0 perhaps indicator for LKAS gree/white/yellow?
+  byte 1 perhaps turning wheel?
 294 bytes 4 breaking intensity
 2e0 distance counter (bytes 1/2 and bytes 3/4 (slightly smaller value))
 2ea Gear Shift byte 0 bitmask 4.... maybe 4=D, 3=N, 2=R, 1=P  ✅ PRNDL "Reverse" "Drive" "Neutral" "Park" ;
