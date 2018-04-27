@@ -4,10 +4,17 @@ There are two CAN buses I've analyzed so far:
 * CAN C  This is the bus exposed over OBD2. It's also on bus 0 on the forward-facing camera. Here's my DBC for it: https://github.com/adhintz/opendbc/blob/master/chrysler_pacifica_2017_hybrid.dbc
 * CAN C Private Fusion Bus: This is bus 1 on the forward-facing camera. It appears to include signals for radar. Here's my DBC for it: https://github.com/adhintz/opendbc/blob/master/chrysler_pacifica_2017_hybrid_private_fusion.dbc
 
-To read the CAN C Private Fusion Bus, you'll need to build a Giraffe that sits between the forward-facing camera (by the rear-view mirror) and the rest of the car. I've built a couple of them so far. TODO(adhintz) add plans for this.
+To read the CAN C Private Fusion Bus, you'll need to build a Giraffe that sits between the LKAS forward-facing camera (by the rear-view mirror) and the rest of the car. I've built a couple of them so far. TODO(adhintz) add plans for this.
 
 I've been able to emulate the LKAS system and use it to turn the steering wheel at 35+ mph. Here's code to emulate the LKAS and turn the wheel to the left when you turn on the high-beam stalk: https://gist.github.com/adhintz/babd3bce87503687652b4d5e402ce130
 Note that on the Giraffe you'll need to set the bus0 switches to off otherwise the real LKAS system will complain when it sees packets that it didn't send.
+
+## TODO
+* Radar: Analyze the radar signals on the private fusion bus to populate OP's radar_interface.py  This is partially done (see the *private_fusion.dbc) but there are still many things to figure out.
+* ACC: Find the adaptive cruise control signals and how it controls gas/brake.
+* Park Sense: Find the Park Sense signals and use them to steer with both more torque and under 35mph.
+
+## Finding data on electronic components
 
 To look up technical details (pin-outs) on electronic parts, search this site: http://connectors.dcctools.com/home.htm
 
@@ -26,3 +33,6 @@ CAN buses mentioned with examples:
 
 List of CAN buses based on part list: CAN C BODY, CAN C IP, CAN IHS BODY, CAN IHS IP.
 IHS is interior high speed (less critical systems). C is for more critical systems.
+
+## Example drives
+* [LKAS triggers around 25seconds](https://community.comma.ai/cabana/?route=2d534e809790e138%7C2018-03-11--14-33-05&max=1&url=https%3A%2F%2Fchffrprivate.blob.core.windows.net%2Fchffrprivate3%2Fv2%2F2d534e809790e138%2F344f6f21d2d856ac8a87bb0b71dd2bb7_2018-03-11--14-33-05)
