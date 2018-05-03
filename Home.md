@@ -10,7 +10,7 @@ I've been able to emulate the LKAS system and use it to turn the steering wheel 
 Note that on the Giraffe you'll need to set the bus0 switches to off otherwise the real LKAS system will complain when it sees packets that it didn't send.
 
 ## TODO
-* Radar: Analyze the radar signals on the private fusion bus to populate OP's radar_interface.py  This is partially done (see the *private_fusion.dbc) but there are still many things to figure out.
+* Radar: Analyze the radar signals on the private fusion bus to populate OP's radar_interface.py  This is partially done (see the *private_fusion.dbc) but there are still many things to figure out. Update: this is mostly done. c_1 appears to have LONG_DIST and LAT_DIST. d_1 has the corresponding REL_SPEED. The other c_* and d_* signals appear to follow this pattern.
 * ACC: Find the adaptive cruise control signals and how it controls gas/brake.
 * Park Sense: Find the Park Sense signals and use them to steer with both more torque and under 35mph.
 
